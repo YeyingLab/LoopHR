@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+/checkpoints/
+*.pt
+*.safetensors
+*.png
+*.jpg
+!/assets/*.jpg
+/outputs/

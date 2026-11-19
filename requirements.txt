@@ -1,0 +1,8 @@
+torch>=2.1
+transformers>=4.40,<5  # 5.x tokenizes trailing whitespace differently from the trained models
+sentencepiece
+numpy
+pyyaml
+pillow
+huggingface_hub  # the hf download command in scripts/demo.sh
+# optional, scripts/base_reference.py only: diffusers accelerate
