@@ -2,6 +2,8 @@
 
 Training-free high-resolution image generation with a looped diffusion transformer.
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.09152-b31b1b.svg)](https://arxiv.org/abs/2612.09152)
+
 <p align="center"><img src="assets/teaser.jpg" width="100%" alt="LoopHR results from 4096 x 4096 to 6272 x 2688, and Patch-FID and time at 4K"/></p>
 
 LoopHR turns a frozen [Looped-DiT](https://huggingface.co/sensenova/Looped-DiT-B16), trained only at
